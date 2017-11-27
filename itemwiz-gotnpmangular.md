@@ -1,6 +1,6 @@
 #### Message
 
-This project has already got Angular installed.
+This project has already got Angular npm packages installed.
 
 #### Explanation
 
