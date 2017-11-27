@@ -1,7 +1,7 @@
-Message
+#### Message
 
 This project has already got Angular installed.
 
-Explanation
+#### Explanation
 
 There is an `@angular/core` reference found in the package.json file. The automatic installation option is disabled.
